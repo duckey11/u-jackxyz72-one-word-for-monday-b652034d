@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """One Word for Monday: write the chosen replacement name to entry.txt.
 
-The word is "Zora": a real given name meaning "dawn", short, brisk and
-easy to say and remember after one hearing. It reads as a name rather
-than a description or a mood, fits the first light of the working week,
-and slides into ordinary sentences in Monday's place
+The word is "Zora": a genuine first name, tied to the first light of
+the day, which is exactly the feeling a week should open with. It is
+brief, clear to pronounce, and sticks after a single hearing. It
+behaves like a name on a calendar, not a label for a mood, and it
+drops cleanly into everyday sentences where Monday used to sit
 ("See you on Zora", "Zora morning").
 
 Deterministic: the same word is written on every run.
